@@ -59,6 +59,10 @@ class VSCode(unittest.TestCase):
         for key, v in values:
             if key == "editorUnnecessaryCode.opacity":  # an opacity mask, not a color
                 continue
+            if isinstance(v, dict):  # semantic token with font style
+                if "foreground" not in v:
+                    continue
+                v = v["foreground"]
             self.assertTrue(v[:7] in HEX or v in allowed_derived, f"{key}: {v}")
 
 
@@ -194,6 +198,15 @@ class Apps(unittest.TestCase):
         t = (ROOT / "ports/nvim/colors/nagi.lua").read_text()
         self.assertIn(f'kori = "{C["kori"]}"', t)
         self.assertIn('Comment = { fg = c.hai, italic = true }', t)
+
+
+class Meaning(unittest.TestCase):
+    def test_beni_is_only_for_errors_in_syntax(self):
+        t = json.loads((ROOT / "ports/vscode/themes/nagi-color-theme.json").read_text())
+        red = [r["scope"][0] for r in t["tokenColors"] if r["settings"].get("foreground") == C["beni"]]
+        self.assertEqual(sorted(red), ["invalid", "markup.deleted"])
+        sem = [k for k, v in t["semanticTokenColors"].items() if (v.get("foreground") if isinstance(v, dict) else v) == C["beni"]]
+        self.assertEqual(sem, [])
 
 
 if __name__ == "__main__":

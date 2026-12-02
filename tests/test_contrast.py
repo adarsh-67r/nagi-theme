@@ -46,6 +46,7 @@ class Contrast(unittest.TestCase):
             "ports/vscode/themes/nagi-color-theme.json": '"editorLineNumber.foreground": "' + P["suna"],
             "ports/nvim/colors/nagi.lua": "LineNr = { fg = c.suna }",
             "ports/kitty/nagi.conf": "color8 " + P["suna"],
+            "ports/vscode/themes/nagi-color-theme.json": '"terminal.ansiBrightBlack": "' + P["suna"],
             "ports/bat/Nagi.tmTheme": "<key>gutterForeground</key><string>" + P["suna"],
         }
         for f, s in checks.items():
