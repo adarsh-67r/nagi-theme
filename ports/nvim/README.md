@@ -8,3 +8,5 @@ With lazy.nvim, point it at this folder of a local clone:
 { dir = "~/nagi-theme/ports/nvim", lazy = false, priority = 1000,
   config = function() vim.cmd.colorscheme("nagi") end }
 ```
+
+**Nagi Asa** (朝, the light variant): `colors/nagi-asa.lua`, then `:colorscheme nagi-asa`.

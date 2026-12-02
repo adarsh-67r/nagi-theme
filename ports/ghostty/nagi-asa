@@ -1,0 +1,23 @@
+# 凪 Nagi Asa for Ghostty
+background = #f4f6fa
+foreground = #141c26
+cursor-color = #205397
+cursor-text = #f4f6fa
+selection-background = #d4dbe5
+selection-foreground = #141c26
+palette = 0=#28313d
+palette = 1=#982d20
+palette = 2=#2b5d3b
+palette = 3=#6b4e15
+palette = 4=#205397
+palette = 5=#713c90
+palette = 6=#2a5a57
+palette = 7=#d4dbe5
+palette = 8=#5b5f67
+palette = 9=#5e211c
+palette = 10=#1d3d2c
+palette = 11=#433415
+palette = 12=#295da3
+palette = 13=#472a5f
+palette = 14=#1c3c3d
+palette = 15=#e1e6ee

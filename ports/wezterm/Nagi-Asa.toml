@@ -1,0 +1,17 @@
+# 凪 Nagi Asa for WezTerm
+[colors]
+background = "#f4f6fa"
+foreground = "#141c26"
+cursor_bg = "#205397"
+cursor_fg = "#f4f6fa"
+cursor_border = "#205397"
+selection_bg = "#d4dbe5"
+selection_fg = "#141c26"
+scrollbar_thumb = "#d4dbe5"
+split = "#b8c1cd"
+ansi = ["#28313d", "#982d20", "#2b5d3b", "#6b4e15", "#205397", "#713c90", "#2a5a57", "#d4dbe5"]
+brights = ["#5b5f67", "#5e211c", "#1d3d2c", "#433415", "#295da3", "#472a5f", "#1c3c3d", "#e1e6ee"]
+
+[metadata]
+name = "Nagi Asa"
+origin_url = "https://github.com/adarsh-67r/nagi-theme"

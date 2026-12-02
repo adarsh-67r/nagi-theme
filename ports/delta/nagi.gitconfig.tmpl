@@ -1,11 +1,11 @@
-# 凪 Nagi for delta: needs the Nagi bat theme (ports/bat). Include from ~/.gitconfig:
+# 凪 {{ name }} for delta: needs the Nagi bat theme (ports/bat). Include from ~/.gitconfig:
 #   [include]
-#       path = /path/to/nagi.gitconfig
+#       path = /path/to/{{ slug }}.gitconfig
 #   [delta]
-#       features = nagi
-[delta "nagi"]
-    syntax-theme = Nagi
-    dark = true
+#       features = {{ slug }}
+[delta "{{ slug }}"]
+    syntax-theme = {{ file }}
+    dark = {{ dark }}
     minus-style = syntax "{{ beni | mix umi 0.82 }}"
     minus-emph-style = syntax "{{ beni | mix umi 0.6 }}"
     plus-style = syntax "{{ take | mix umi 0.82 }}"

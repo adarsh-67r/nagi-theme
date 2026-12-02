@@ -1,7 +1,7 @@
 {
   "$schema": "vscode://schemas/color-theme",
-  "name": "Nagi",
-  "type": "dark",
+  "name": "{{ name }}",
+  "type": "{{ variant }}",
   "semanticHighlighting": true,
   "colors": {
     "focusBorder": "{{ kori | alpha 0.6 }}",
@@ -11,7 +11,7 @@
     "errorForeground": "{{ beni }}",
     "icon.foreground": "{{ shimo }}",
     "selection.background": "{{ kori | alpha 0.3 }}",
-    "widget.shadow": "{{ yoru | alpha 0.6 }}",
+    "widget.shadow": "{{ shadow | alpha 0.6 }}",
     "widget.border": "{{ iwa }}",
     "sash.hoverBorder": "{{ kori | alpha 0.6 }}",
     "textLink.foreground": "{{ kori }}",
@@ -52,7 +52,7 @@
     "badge.background": "{{ kori }}",
     "badge.foreground": "{{ umi }}",
     "progressBar.background": "{{ kori }}",
-    "scrollbar.shadow": "{{ yoru | alpha 0.5 }}",
+    "scrollbar.shadow": "{{ shadow | alpha 0.5 }}",
     "scrollbarSlider.background": "{{ kiri | alpha 0.4 }}",
     "scrollbarSlider.hoverBackground": "{{ kiri | alpha 0.7 }}",
     "scrollbarSlider.activeBackground": "{{ kori | alpha 0.4 }}",
@@ -296,14 +296,14 @@
     "terminal.foreground": "{{ yuki }}",
     "terminal.selectionBackground": "{{ kori | alpha 0.25 }}",
     "terminalCursor.foreground": "{{ kori }}",
-    "terminal.ansiBlack": "{{ iwa }}",
+    "terminal.ansiBlack": "{{ term-black }}",
     "terminal.ansiRed": "{{ beni }}",
     "terminal.ansiGreen": "{{ take }}",
     "terminal.ansiYellow": "{{ kin }}",
     "terminal.ansiBlue": "{{ kori }}",
     "terminal.ansiMagenta": "{{ fuji }}",
     "terminal.ansiCyan": "{{ mizu }}",
-    "terminal.ansiWhite": "{{ shimo }}",
+    "terminal.ansiWhite": "{{ term-white }}",
     "terminal.ansiBrightBlack": "{{ suna }}",
     "terminal.ansiBrightRed": "{{ beni | mix shiro 0.4 }}",
     "terminal.ansiBrightGreen": "{{ take | mix shiro 0.4 }}",
@@ -311,7 +311,7 @@
     "terminal.ansiBrightBlue": "{{ sora }}",
     "terminal.ansiBrightMagenta": "{{ fuji | mix shiro 0.4 }}",
     "terminal.ansiBrightCyan": "{{ mizu | mix shiro 0.4 }}",
-    "terminal.ansiBrightWhite": "{{ shiro }}"
+    "terminal.ansiBrightWhite": "{{ term-bright-white }}"
   },
   "tokenColors": [
     { "scope": ["comment", "punctuation.definition.comment", "string.comment"], "settings": { "foreground": "{{ hai }}", "fontStyle": "italic" } },

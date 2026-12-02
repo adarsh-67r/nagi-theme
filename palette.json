@@ -1,5 +1,13 @@
 {
   "name": "Nagi",
+  "slug": "nagi",
+  "variant": "dark",
+  "roles": {
+    "term-black": "iwa",
+    "term-white": "shimo",
+    "term-bright-white": "shiro",
+    "shadow": "yoru"
+  },
   "colors": [
     {
       "jp": "yoru",

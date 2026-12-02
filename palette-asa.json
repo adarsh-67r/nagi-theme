@@ -1,0 +1,151 @@
+{
+  "name": "Nagi Asa",
+  "slug": "nagi-asa",
+  "variant": "light",
+  "roles": {
+    "term-black": "shimo",
+    "term-white": "iwa",
+    "term-bright-white": "kage",
+    "shadow": "shiro"
+  },
+  "colors": [
+    {
+      "jp": "yoru",
+      "en": "crust",
+      "group": "base",
+      "hex": "#e6ebf2"
+    },
+    {
+      "jp": "umi",
+      "en": "base",
+      "group": "base",
+      "hex": "#f4f6fa"
+    },
+    {
+      "jp": "kumo",
+      "en": "mantle",
+      "group": "base",
+      "hex": "#eceff5"
+    },
+    {
+      "jp": "kage",
+      "en": "surface0",
+      "group": "base",
+      "hex": "#e1e6ee"
+    },
+    {
+      "jp": "iwa",
+      "en": "surface1",
+      "group": "base",
+      "hex": "#d4dbe5"
+    },
+    {
+      "jp": "kiri",
+      "en": "overlay0",
+      "group": "base",
+      "hex": "#b8c1cd"
+    },
+    {
+      "jp": "suna",
+      "en": "overlay1",
+      "group": "base",
+      "hex": "#5b5f67"
+    },
+    {
+      "jp": "hai",
+      "en": "subtext0",
+      "group": "text",
+      "hex": "#51545b"
+    },
+    {
+      "jp": "shimo",
+      "en": "subtext1",
+      "group": "text",
+      "hex": "#28313d"
+    },
+    {
+      "jp": "yuki",
+      "en": "text",
+      "group": "text",
+      "hex": "#141c26"
+    },
+    {
+      "jp": "shiro",
+      "en": "bright",
+      "group": "text",
+      "hex": "#070e16"
+    },
+    {
+      "jp": "kori",
+      "en": "blue",
+      "group": "accent",
+      "hex": "#205397"
+    },
+    {
+      "jp": "sora",
+      "en": "sky",
+      "group": "accent",
+      "hex": "#295da3"
+    },
+    {
+      "jp": "kasumi",
+      "en": "lavender",
+      "group": "accent",
+      "hex": "#3c547c"
+    },
+    {
+      "jp": "mizu",
+      "en": "teal",
+      "group": "accent",
+      "hex": "#2a5a57"
+    },
+    {
+      "jp": "take",
+      "en": "green",
+      "group": "accent",
+      "hex": "#2b5d3b"
+    },
+    {
+      "jp": "kin",
+      "en": "yellow",
+      "group": "accent",
+      "hex": "#6b4e15"
+    },
+    {
+      "jp": "sabi",
+      "en": "orange",
+      "group": "accent",
+      "hex": "#854017"
+    },
+    {
+      "jp": "beni",
+      "en": "red",
+      "group": "accent",
+      "hex": "#982d20"
+    },
+    {
+      "jp": "fuji",
+      "en": "mauve",
+      "group": "accent",
+      "hex": "#713c90"
+    },
+    {
+      "jp": "haori-kin",
+      "en": "gold",
+      "group": "haori",
+      "hex": "#c99a3b"
+    },
+    {
+      "jp": "haori-midori",
+      "en": "forest",
+      "group": "haori",
+      "hex": "#4f8a62"
+    },
+    {
+      "jp": "haori-sabi",
+      "en": "rust",
+      "group": "haori",
+      "hex": "#b0603a"
+    }
+  ]
+}

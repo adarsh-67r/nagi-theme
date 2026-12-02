@@ -47,5 +47,27 @@ class Build(unittest.TestCase):
             self.assertEqual(out.read_text(), "hand edit\n")
 
 
+class Variants(unittest.TestCase):
+    def test_same_names_in_every_palette(self):
+        import json
+        names = lambda f: [(c["jp"], c["en"], c["group"]) for c in json.loads((ROOT / f).read_text())["colors"]]
+        self.assertEqual(names("palette.json"), names("palette-asa.json"))
+
+    def test_out_path(self):
+        from build import out_path
+        cases = {"ports/kitty/nagi.conf.tmpl": "nagi-asa.conf", "ports/bat/Nagi.tmTheme.tmpl": "Nagi-Asa.tmTheme",
+                 "ports/eza/theme.yml.tmpl": "theme-asa.yml", "ports/ghostty/nagi.tmpl": "nagi-asa"}
+        for t, want in cases.items():
+            self.assertEqual(out_path(Path(t), "nagi").name, Path(t).with_suffix("").name)
+            self.assertEqual(out_path(Path(t), "nagi-asa").name, want)
+
+    def test_meta_tokens(self):
+        from build import load_variant
+        c, meta = load_variant(ROOT / "palette-asa.json")
+        self.assertEqual(render("{{ name }}|{{ slug }}|{{ file }}|{{ variant }}|{{ dark }}", c, meta=meta),
+                         "Nagi Asa|nagi-asa|Nagi-Asa|light|false")
+        self.assertEqual(c["term-black"], c["shimo"])
+
+
 if __name__ == "__main__":
     unittest.main()

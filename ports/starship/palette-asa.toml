@@ -1,0 +1,25 @@
+# 凪 Nagi Asa for starship: paste into starship.toml and set  palette = "nagi-asa"
+[palettes.nagi-asa]
+yoru = "#e6ebf2"  # crust
+umi = "#f4f6fa"  # base
+kumo = "#eceff5"  # mantle
+kage = "#e1e6ee"  # surface0
+iwa = "#d4dbe5"  # surface1
+kiri = "#b8c1cd"  # overlay0
+suna = "#5b5f67"  # overlay1
+hai = "#51545b"  # subtext0
+shimo = "#28313d"  # subtext1
+yuki = "#141c26"  # text
+shiro = "#070e16"  # bright
+kori = "#205397"  # blue
+sora = "#295da3"  # sky
+kasumi = "#3c547c"  # lavender
+mizu = "#2a5a57"  # teal
+take = "#2b5d3b"  # green
+kin = "#6b4e15"  # yellow
+sabi = "#854017"  # orange
+beni = "#982d20"  # red
+fuji = "#713c90"  # mauve
+haori_kin = "#c99a3b"  # gold
+haori_midori = "#4f8a62"  # forest
+haori_sabi = "#b0603a"  # rust

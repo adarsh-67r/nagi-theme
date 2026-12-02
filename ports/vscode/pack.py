@@ -5,7 +5,7 @@ import json, sys, zipfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-FILES = ["package.json", "README.md", "icon.png", "themes/nagi-color-theme.json"]
+FILES = ["package.json", "README.md", "icon.png", "themes/nagi-color-theme.json", "themes/nagi-asa-color-theme.json"]
 
 pkg = json.loads((HERE / "package.json").read_text())
 ident = f"{pkg['publisher']}.{pkg['name']}"

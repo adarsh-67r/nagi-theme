@@ -1,0 +1,86 @@
+# 凪 Nagi Asa for eza (0.18+): copy to ~/.config/eza/theme.yml
+colourful: true
+filekinds:
+  normal: {foreground: "#141c26"}
+  directory: {foreground: "#205397", is_bold: true}
+  symlink: {foreground: "#2a5a57"}
+  pipe: {foreground: "#6b4e15"}
+  block_device: {foreground: "#6b4e15", is_bold: true}
+  char_device: {foreground: "#6b4e15", is_bold: true}
+  socket: {foreground: "#713c90"}
+  special: {foreground: "#713c90"}
+  executable: {foreground: "#2b5d3b", is_bold: true}
+  mount_point: {foreground: "#295da3", is_underline: true}
+perms:
+  user_read: {foreground: "#6b4e15"}
+  user_write: {foreground: "#982d20"}
+  user_execute_file: {foreground: "#2b5d3b", is_bold: true}
+  user_execute_other: {foreground: "#2b5d3b"}
+  group_read: {foreground: "#867043"}
+  group_write: {foreground: "#aa554c"}
+  group_execute: {foreground: "#537c61"}
+  other_read: {foreground: "#9b8965"}
+  other_write: {foreground: "#b8736c"}
+  other_execute: {foreground: "#71937e"}
+  special_user_file: {foreground: "#713c90"}
+  special_other: {foreground: "#713c90"}
+  attribute: {foreground: "#51545b"}
+size:
+  number_byte: {foreground: "#28313d"}
+  number_kilo: {foreground: "#2a5a57"}
+  number_mega: {foreground: "#205397"}
+  number_giga: {foreground: "#713c90"}
+  number_huge: {foreground: "#982d20"}
+  unit_byte: {foreground: "#51545b"}
+  unit_kilo: {foreground: "#678988"}
+  unit_mega: {foreground: "#6084b5"}
+  unit_giga: {foreground: "#9874b0"}
+  unit_huge: {foreground: "#b46961"}
+  major: {foreground: "#6b4e15"}
+  minor: {foreground: "#6b4e15"}
+users:
+  user_you: {foreground: "#3c547c"}
+  user_root: {foreground: "#982d20", is_bold: true}
+  user_other: {foreground: "#51545b"}
+  group_yours: {foreground: "#7385a2"}
+  group_other: {foreground: "#5b5f67"}
+  group_root: {foreground: "#982d20"}
+links:
+  normal: {foreground: "#2a5a57"}
+  multi_link_file: {foreground: "#6b4e15"}
+git:
+  new: {foreground: "#2b5d3b"}
+  modified: {foreground: "#6b4e15"}
+  deleted: {foreground: "#982d20"}
+  renamed: {foreground: "#2a5a57"}
+  typechange: {foreground: "#713c90"}
+  ignored: {foreground: "#5b5f67"}
+  conflicted: {foreground: "#982d20", is_bold: true}
+git_repo:
+  branch_main: {foreground: "#205397"}
+  branch_other: {foreground: "#713c90"}
+  git_clean: {foreground: "#2b5d3b"}
+  git_dirty: {foreground: "#6b4e15"}
+file_type:
+  image: {foreground: "#713c90"}
+  video: {foreground: "#982d20"}
+  music: {foreground: "#2a5a57"}
+  lossless: {foreground: "#2a5a57"}
+  crypto: {foreground: "#854017"}
+  document: {foreground: "#28313d"}
+  compressed: {foreground: "#854017"}
+  temp: {foreground: "#5b5f67"}
+  compiled: {foreground: "#5b5f67"}
+  build: {foreground: "#6b4e15", is_underline: true}
+  source: {foreground: "#295da3"}
+punctuation: {foreground: "#b8c1cd"}
+date: {foreground: "#3c547c"}
+inode: {foreground: "#51545b"}
+blocks: {foreground: "#51545b"}
+header: {foreground: "#28313d", is_underline: true}
+octal: {foreground: "#2a5a57"}
+flags: {foreground: "#713c90"}
+symlink_path: {foreground: "#2a5a57"}
+control_char: {foreground: "#982d20"}
+broken_symlink: {foreground: "#982d20"}
+broken_path_overlay: {foreground: "#982d20", is_underline: true}

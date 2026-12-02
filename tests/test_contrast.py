@@ -4,7 +4,12 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-P = {c["jp"]: c["hex"] for c in json.loads((ROOT / "palette.json").read_text())["colors"]}
+def palette(name):
+    return {c["jp"]: c["hex"] for c in json.loads((ROOT / name).read_text())["colors"]}
+
+
+P = palette("palette.json")
+VARIANTS = {"nagi": P, "nagi-asa": palette("palette-asa.json")}
 BACKGROUNDS = ["yoru", "umi", "kumo", "kage", "iwa"]
 TEXT = ["hai", "shimo", "yuki", "shiro", "kori", "sora", "kasumi", "mizu", "take", "kin", "sabi", "beni", "fuji"]
 DIM = ["suna"]  # line numbers, hints, bright black: readable but quiet
@@ -27,14 +32,33 @@ class Contrast(unittest.TestCase):
         self.assertAlmostEqual(contrast("#000000", "#ffffff"), 21, places=3)
 
     def test_text_is_aa(self):
-        for fg in TEXT:
-            for bg in BACKGROUNDS:
-                self.assertGreaterEqual(contrast(P[fg], P[bg]), 4.5, f"{fg} on {bg}")
+        for v, pal in VARIANTS.items():
+            for fg in TEXT:
+                for bg in BACKGROUNDS:
+                    self.assertGreaterEqual(contrast(pal[fg], pal[bg]), 4.5, f"{v}: {fg} on {bg}")
 
     def test_dim_is_readable(self):
-        for fg in DIM:
-            for bg in ("yoru", "umi", "kumo"):
-                self.assertGreaterEqual(contrast(P[fg], P[bg]), 3.0, f"{fg} on {bg}")
+        for v, pal in VARIANTS.items():
+            for fg in DIM:
+                for bg in ("yoru", "umi", "kumo"):
+                    self.assertGreaterEqual(contrast(pal[fg], pal[bg]), 3.0, f"{v}: {fg} on {bg}")
+
+    def test_asa_code_is_aaa_on_editor(self):
+        a = VARIANTS["nagi-asa"]
+        for fg in ["hai", "kori", "kasumi", "mizu", "take", "kin", "sabi", "beni", "fuji"]:
+            self.assertGreaterEqual(contrast(a[fg], a["umi"]), 7.0, fg)
+
+    def test_terminal_black_and_white_suit_the_background(self):
+        for v in VARIANTS:
+            data = json.loads((ROOT / ("palette.json" if v == "nagi" else "palette-asa.json")).read_text())
+            pal = VARIANTS[v]
+            black, white = pal[data["roles"]["term-black"]], pal[data["roles"]["term-white"]]
+            if data["variant"] == "dark":
+                self.assertLess(luminance(black), luminance(white), v)
+            else:
+                self.assertGreater(luminance(black), 0, v)
+                self.assertLess(luminance(black), luminance(white), v)
+                self.assertGreaterEqual(contrast(black, pal["umi"]), 7, f"{v}: black text must read on light bg")
 
     def test_every_color_is_classified(self):
         base = set(BACKGROUNDS) | set(TEXT) | set(DIM) | set(DECOR)

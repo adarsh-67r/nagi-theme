@@ -25,6 +25,10 @@
 
 <p align="center"><img src="assets/palette.svg" alt="The 23 Nagi colors" width="100%"></p>
 
+<p align="center"><b>Nagi Asa</b> (朝, morning): the light twin, same names and roles, every port.</p>
+
+<p align="center"><img src="assets/palette-asa.svg" alt="The 23 Nagi Asa colors" width="100%"></p>
+
 &nbsp;
 
 ## Ports
@@ -57,31 +61,31 @@ Nagi started as the theme of the [nagi](https://github.com/adarsh-67r/nagi) Arch
 
 Every color has a Japanese name and a plain English role. Use whichever you like; [`palette.json`](palette.json) has both.
 
-| Group | Name | Role | Hex |
-|---|---|---|---|
-| Base | yoru · 夜 night | crust | `#070e16` |
-| | umi · 海 sea | base | `#0a131d` |
-| | kumo · 雲 cloud | mantle | `#0f1a26` |
-| | kage · 影 shadow | surface0 | `#141c26` |
-| | iwa · 岩 rock | surface1 | `#1c2633` |
-| | kiri · 霧 fog | overlay0 | `#3a4656` |
-| | suna · 砂 sand | overlay1 | `#5f6773` |
-| Text | hai · 灰 ash | subtext0 | `#8d9199` |
-| | shimo · 霜 frost | subtext1 | `#c3cad6` |
-| | yuki · 雪 snow | text | `#e1e2e8` |
-| | shiro · 白 white | bright | `#f4f6fa` |
-| Accent | kori · 氷 ice | blue | `#a2c9fd` |
-| | sora · 空 sky | sky | `#c2dcff` |
-| | kasumi · 霞 haze | lavender | `#bbc7db` |
-| | mizu · 水 water | teal | `#7fc4c0` |
-| | take · 竹 bamboo | green | `#9fd3b0` |
-| | kin · 金 gold | yellow | `#e8c98a` |
-| | sabi · 錆 rust | orange | `#f0b08a` |
-| | beni · 紅 crimson | red | `#ffb4ab` |
-| | fuji · 藤 wisteria | mauve | `#d6bee4` |
-| Haori | haori-kin | gold | `#c99a3b` |
-| | haori-midori | forest | `#4f8a62` |
-| | haori-sabi | rust | `#b0603a` |
+| Group | Name | Role | Nagi | Nagi Asa |
+|---|---|---|---|---|
+| Base | yoru · 夜 night | crust | `#070e16` | `#e6ebf2` |
+| | umi · 海 sea | base | `#0a131d` | `#f4f6fa` |
+| | kumo · 雲 cloud | mantle | `#0f1a26` | `#eceff5` |
+| | kage · 影 shadow | surface0 | `#141c26` | `#e1e6ee` |
+| | iwa · 岩 rock | surface1 | `#1c2633` | `#d4dbe5` |
+| | kiri · 霧 fog | overlay0 | `#3a4656` | `#b8c1cd` |
+| | suna · 砂 sand | overlay1 | `#5f6773` | `#5b5f67` |
+| Text | hai · 灰 ash | subtext0 | `#8d9199` | `#51545b` |
+| | shimo · 霜 frost | subtext1 | `#c3cad6` | `#28313d` |
+| | yuki · 雪 snow | text | `#e1e2e8` | `#141c26` |
+| | shiro · 白 white | bright | `#f4f6fa` | `#070e16` |
+| Accent | kori · 氷 ice | blue | `#a2c9fd` | `#205397` |
+| | sora · 空 sky | sky | `#c2dcff` | `#295da3` |
+| | kasumi · 霞 haze | lavender | `#bbc7db` | `#3c547c` |
+| | mizu · 水 water | teal | `#7fc4c0` | `#2a5a57` |
+| | take · 竹 bamboo | green | `#9fd3b0` | `#2b5d3b` |
+| | kin · 金 gold | yellow | `#e8c98a` | `#6b4e15` |
+| | sabi · 錆 rust | orange | `#f0b08a` | `#854017` |
+| | beni · 紅 crimson | red | `#ffb4ab` | `#982d20` |
+| | fuji · 藤 wisteria | mauve | `#d6bee4` | `#713c90` |
+| Haori | haori-kin | gold | `#c99a3b` | `#c99a3b` |
+| | haori-midori | forest | `#4f8a62` | `#4f8a62` |
+| | haori-sabi | rust | `#b0603a` | `#b0603a` |
 
 ## Rules for ports
 
@@ -93,12 +97,16 @@ Every color has a Japanese name and a plain English role. Use whichever you like
 - **Syntax**: keywords `fuji`, strings `take`, numbers and constants `kin`, functions `mizu`, types `kasumi`, parameters `sabi`, comments `hai` in italic, plain text `yuki`.
 - **Terminal**: black `iwa` (bright black `suna`), red `beni`, green `take`, yellow `kin`, blue `kori`, magenta `fuji`, cyan `mizu`, white `shimo`. Brights lean toward `shiro`, dims toward `umi`.
 
+## Nagi Asa
+
+Every port has a light file next to the dark one (`nagi.conf` → `nagi-asa.conf`, `theme.yml` → `theme-asa.yml`). Asa keeps the names and the rules above; its colors are darker so code reads at 7:1 or more on the light background, and in terminals black and white swap places so black stays the text color.
+
 ## Making a port
 
 Ports are generated from `palette.json`, so a color changes everywhere at once.
 
 1. Write `ports/<app>/<file>.tmpl` using `{{ kori }}`. Filters: `bare` (no `#`), `upper`, `alpha 0.5`, `mix umi 0.25`, `ron` (COSMIC floats), `rgb`, `ansi` (`162;201;253`).
-2. Run `python3 build.py`. It writes `<file>` next to the template. Commit both.
+2. Run `python3 build.py`. It writes `<file>` (from `palette.json`) and its Asa twin (from `palette-asa.json`) next to the template. Commit all three. Templates can also use `{{ name }}`, `{{ slug }}`, `{{ file }}`, `{{ variant }}`, `{{ dark }}` and the terminal roles `{{ term-black }}`, `{{ term-white }}`, `{{ term-bright-white }}`, `{{ shadow }}`.
 3. Never edit generated files by hand; CI runs `python3 build.py --check`.
 
 Needs only Python 3.11+.

@@ -133,8 +133,8 @@ for group, spec in pairs(hl) do
   vim.api.nvim_set_hl(0, group, spec)
 end
 
-local term = { c.iwa, c.beni, c.take, c.kin, c.kori, c.fuji, c.mizu, c.shimo,
-  c.suna, c.beni, c.take, c.kin, c.sora, c.fuji, c.mizu, c.shiro }
+local term = { "#1c2633", c.beni, c.take, c.kin, c.kori, c.fuji, c.mizu, "#c3cad6",
+  c.suna, c.beni, c.take, c.kin, c.sora, c.fuji, c.mizu, "#f4f6fa" }
 for i, col in ipairs(term) do
   vim.g["terminal_color_" .. (i - 1)] = col
 end

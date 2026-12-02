@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="777" viewBox="0 0 1340 777" font-family="JetBrains Mono, monospace">
+<rect width="100%" height="100%" rx="18" fill="#f4f6fa"/>
+<text x="40" y="44" fill="#205397" font-size="24" font-weight="700">凪 Nagi Asa</text>
+<text x="40" y="70" fill="#51545b" font-size="15" letter-spacing="3">BASE</text>
+<rect x="40" y="86" width="126" height="64" rx="10" fill="#e6ebf2" stroke="#d4dbe5"/>
+<text x="40" y="170" fill="#141c26" font-size="15" font-weight="700">yoru</text>
+<text x="40" y="188" fill="#51545b" font-size="13">crust</text>
+<text x="40" y="205" fill="#28313d" font-size="13">#e6ebf2</text>
+<rect x="180" y="86" width="126" height="64" rx="10" fill="#f4f6fa" stroke="#d4dbe5"/>
+<text x="180" y="170" fill="#141c26" font-size="15" font-weight="700">umi</text>
+<text x="180" y="188" fill="#51545b" font-size="13">base</text>
+<text x="180" y="205" fill="#28313d" font-size="13">#f4f6fa</text>
+<rect x="320" y="86" width="126" height="64" rx="10" fill="#eceff5" stroke="#d4dbe5"/>
+<text x="320" y="170" fill="#141c26" font-size="15" font-weight="700">kumo</text>
+<text x="320" y="188" fill="#51545b" font-size="13">mantle</text>
+<text x="320" y="205" fill="#28313d" font-size="13">#eceff5</text>
+<rect x="460" y="86" width="126" height="64" rx="10" fill="#e1e6ee" stroke="#d4dbe5"/>
+<text x="460" y="170" fill="#141c26" font-size="15" font-weight="700">kage</text>
+<text x="460" y="188" fill="#51545b" font-size="13">surface0</text>
+<text x="460" y="205" fill="#28313d" font-size="13">#e1e6ee</text>
+<rect x="600" y="86" width="126" height="64" rx="10" fill="#d4dbe5" stroke="#d4dbe5"/>
+<text x="600" y="170" fill="#141c26" font-size="15" font-weight="700">iwa</text>
+<text x="600" y="188" fill="#51545b" font-size="13">surface1</text>
+<text x="600" y="205" fill="#28313d" font-size="13">#d4dbe5</text>
+<rect x="740" y="86" width="126" height="64" rx="10" fill="#b8c1cd" stroke="#d4dbe5"/>
+<text x="740" y="170" fill="#141c26" font-size="15" font-weight="700">kiri</text>
+<text x="740" y="188" fill="#51545b" font-size="13">overlay0</text>
+<text x="740" y="205" fill="#28313d" font-size="13">#b8c1cd</text>
+<rect x="880" y="86" width="126" height="64" rx="10" fill="#5b5f67" stroke="#d4dbe5"/>
+<text x="880" y="170" fill="#141c26" font-size="15" font-weight="700">suna</text>
+<text x="880" y="188" fill="#51545b" font-size="13">overlay1</text>
+<text x="880" y="205" fill="#28313d" font-size="13">#5b5f67</text>
+<text x="40" y="251" fill="#51545b" font-size="15" letter-spacing="3">TEXT</text>
+<rect x="40" y="267" width="126" height="64" rx="10" fill="#51545b" stroke="#d4dbe5"/>
+<text x="40" y="351" fill="#141c26" font-size="15" font-weight="700">hai</text>
+<text x="40" y="369" fill="#51545b" font-size="13">subtext0</text>
+<text x="40" y="386" fill="#28313d" font-size="13">#51545b</text>
+<rect x="180" y="267" width="126" height="64" rx="10" fill="#28313d" stroke="#d4dbe5"/>
+<text x="180" y="351" fill="#141c26" font-size="15" font-weight="700">shimo</text>
+<text x="180" y="369" fill="#51545b" font-size="13">subtext1</text>
+<text x="180" y="386" fill="#28313d" font-size="13">#28313d</text>
+<rect x="320" y="267" width="126" height="64" rx="10" fill="#141c26" stroke="#d4dbe5"/>
+<text x="320" y="351" fill="#141c26" font-size="15" font-weight="700">yuki</text>
+<text x="320" y="369" fill="#51545b" font-size="13">text</text>
+<text x="320" y="386" fill="#28313d" font-size="13">#141c26</text>
+<rect x="460" y="267" width="126" height="64" rx="10" fill="#070e16" stroke="#d4dbe5"/>
+<text x="460" y="351" fill="#141c26" font-size="15" font-weight="700">shiro</text>
+<text x="460" y="369" fill="#51545b" font-size="13">bright</text>
+<text x="460" y="386" fill="#28313d" font-size="13">#070e16</text>
+<text x="40" y="432" fill="#51545b" font-size="15" letter-spacing="3">ACCENT</text>
+<rect x="40" y="448" width="126" height="64" rx="10" fill="#205397" stroke="#d4dbe5"/>
+<text x="40" y="532" fill="#141c26" font-size="15" font-weight="700">kori</text>
+<text x="40" y="550" fill="#51545b" font-size="13">blue</text>
+<text x="40" y="567" fill="#28313d" font-size="13">#205397</text>
+<rect x="180" y="448" width="126" height="64" rx="10" fill="#295da3" stroke="#d4dbe5"/>
+<text x="180" y="532" fill="#141c26" font-size="15" font-weight="700">sora</text>
+<text x="180" y="550" fill="#51545b" font-size="13">sky</text>
+<text x="180" y="567" fill="#28313d" font-size="13">#295da3</text>
+<rect x="320" y="448" width="126" height="64" rx="10" fill="#3c547c" stroke="#d4dbe5"/>
+<text x="320" y="532" fill="#141c26" font-size="15" font-weight="700">kasumi</text>
+<text x="320" y="550" fill="#51545b" font-size="13">lavender</text>
+<text x="320" y="567" fill="#28313d" font-size="13">#3c547c</text>
+<rect x="460" y="448" width="126" height="64" rx="10" fill="#2a5a57" stroke="#d4dbe5"/>
+<text x="460" y="532" fill="#141c26" font-size="15" font-weight="700">mizu</text>
+<text x="460" y="550" fill="#51545b" font-size="13">teal</text>
+<text x="460" y="567" fill="#28313d" font-size="13">#2a5a57</text>
+<rect x="600" y="448" width="126" height="64" rx="10" fill="#2b5d3b" stroke="#d4dbe5"/>
+<text x="600" y="532" fill="#141c26" font-size="15" font-weight="700">take</text>
+<text x="600" y="550" fill="#51545b" font-size="13">green</text>
+<text x="600" y="567" fill="#28313d" font-size="13">#2b5d3b</text>
+<rect x="740" y="448" width="126" height="64" rx="10" fill="#6b4e15" stroke="#d4dbe5"/>
+<text x="740" y="532" fill="#141c26" font-size="15" font-weight="700">kin</text>
+<text x="740" y="550" fill="#51545b" font-size="13">yellow</text>
+<text x="740" y="567" fill="#28313d" font-size="13">#6b4e15</text>
+<rect x="880" y="448" width="126" height="64" rx="10" fill="#854017" stroke="#d4dbe5"/>
+<text x="880" y="532" fill="#141c26" font-size="15" font-weight="700">sabi</text>
+<text x="880" y="550" fill="#51545b" font-size="13">orange</text>
+<text x="880" y="567" fill="#28313d" font-size="13">#854017</text>
+<rect x="1020" y="448" width="126" height="64" rx="10" fill="#982d20" stroke="#d4dbe5"/>
+<text x="1020" y="532" fill="#141c26" font-size="15" font-weight="700">beni</text>
+<text x="1020" y="550" fill="#51545b" font-size="13">red</text>
+<text x="1020" y="567" fill="#28313d" font-size="13">#982d20</text>
+<rect x="1160" y="448" width="126" height="64" rx="10" fill="#713c90" stroke="#d4dbe5"/>
+<text x="1160" y="532" fill="#141c26" font-size="15" font-weight="700">fuji</text>
+<text x="1160" y="550" fill="#51545b" font-size="13">mauve</text>
+<text x="1160" y="567" fill="#28313d" font-size="13">#713c90</text>
+<text x="40" y="613" fill="#51545b" font-size="15" letter-spacing="3">HAORI</text>
+<rect x="40" y="629" width="126" height="64" rx="10" fill="#c99a3b" stroke="#d4dbe5"/>
+<text x="40" y="713" fill="#141c26" font-size="15" font-weight="700">haori-kin</text>
+<text x="40" y="731" fill="#51545b" font-size="13">gold</text>
+<text x="40" y="748" fill="#28313d" font-size="13">#c99a3b</text>
+<rect x="180" y="629" width="126" height="64" rx="10" fill="#4f8a62" stroke="#d4dbe5"/>
+<text x="180" y="713" fill="#141c26" font-size="15" font-weight="700">haori-midori</text>
+<text x="180" y="731" fill="#51545b" font-size="13">forest</text>
+<text x="180" y="748" fill="#28313d" font-size="13">#4f8a62</text>
+<rect x="320" y="629" width="126" height="64" rx="10" fill="#b0603a" stroke="#d4dbe5"/>
+<text x="320" y="713" fill="#141c26" font-size="15" font-weight="700">haori-sabi</text>
+<text x="320" y="731" fill="#51545b" font-size="13">rust</text>
+<text x="320" y="748" fill="#28313d" font-size="13">#b0603a</text>
+</svg>

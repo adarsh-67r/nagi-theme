@@ -1,7 +1,7 @@
 {
   "name": "nagi-theme",
   "displayName": "Nagi",
-  "description": "凪 Nagi: a quiet dark color scheme. Dead calm.",
+  "description": "凪 Nagi: a quiet dark color scheme, and Nagi Asa (朝), its light morning twin.",
   "version": "1.1.0",
   "publisher": "adarsh-67r",
   "icon": "icon.png",
@@ -25,15 +25,17 @@
     "Themes"
   ],
   "keywords": [
-    "theme",
+    "blue",
+    "color theme",
     "dark",
     "dark theme",
-    "color theme",
-    "nagi",
-    "blue",
-    "navy",
+    "japanese",
+    "light",
+    "light theme",
     "minimal",
-    "japanese"
+    "nagi",
+    "navy",
+    "theme"
   ],
   "contributes": {
     "themes": [
@@ -41,6 +43,11 @@
         "label": "Nagi",
         "uiTheme": "vs-dark",
         "path": "./themes/nagi-color-theme.json"
+      },
+      {
+        "label": "Nagi Asa",
+        "uiTheme": "vs",
+        "path": "./themes/nagi-asa-color-theme.json"
       }
     ]
   }

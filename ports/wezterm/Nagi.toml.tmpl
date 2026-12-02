@@ -1,4 +1,4 @@
-# 凪 Nagi for WezTerm
+# 凪 {{ name }} for WezTerm
 [colors]
 background = "{{ umi }}"
 foreground = "{{ yuki }}"
@@ -9,9 +9,9 @@ selection_bg = "{{ iwa }}"
 selection_fg = "{{ yuki }}"
 scrollbar_thumb = "{{ iwa }}"
 split = "{{ kiri }}"
-ansi = ["{{ iwa }}", "{{ beni }}", "{{ take }}", "{{ kin }}", "{{ kori }}", "{{ fuji }}", "{{ mizu }}", "{{ shimo }}"]
-brights = ["{{ suna }}", "{{ beni | mix shiro 0.4 }}", "{{ take | mix shiro 0.4 }}", "{{ kin | mix shiro 0.4 }}", "{{ sora }}", "{{ fuji | mix shiro 0.4 }}", "{{ mizu | mix shiro 0.4 }}", "{{ shiro }}"]
+ansi = ["{{ term-black }}", "{{ beni }}", "{{ take }}", "{{ kin }}", "{{ kori }}", "{{ fuji }}", "{{ mizu }}", "{{ term-white }}"]
+brights = ["{{ suna }}", "{{ beni | mix shiro 0.4 }}", "{{ take | mix shiro 0.4 }}", "{{ kin | mix shiro 0.4 }}", "{{ sora }}", "{{ fuji | mix shiro 0.4 }}", "{{ mizu | mix shiro 0.4 }}", "{{ term-bright-white }}"]
 
 [metadata]
-name = "Nagi"
+name = "{{ name }}"
 origin_url = "https://github.com/adarsh-67r/nagi-theme"

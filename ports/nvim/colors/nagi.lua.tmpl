@@ -1,9 +1,9 @@
--- 凪 Nagi for Neovim: put in ~/.config/nvim/colors/, then :colorscheme nagi
+-- 凪 {{ name }} for Neovim: put in ~/.config/nvim/colors/, then :colorscheme {{ slug }}
 vim.cmd("hi clear")
 if vim.fn.exists("syntax_on") == 1 then vim.cmd("syntax reset") end
-vim.o.background = "dark"
+vim.o.background = "{{ variant }}"
 vim.o.termguicolors = true
-vim.g.colors_name = "nagi"
+vim.g.colors_name = "{{ slug }}"
 
 local c = {
   yoru = "{{ yoru }}", umi = "{{ umi }}", kumo = "{{ kumo }}", kage = "{{ kage }}", iwa = "{{ iwa }}",
@@ -133,8 +133,8 @@ for group, spec in pairs(hl) do
   vim.api.nvim_set_hl(0, group, spec)
 end
 
-local term = { c.iwa, c.beni, c.take, c.kin, c.kori, c.fuji, c.mizu, c.shimo,
-  c.suna, c.beni, c.take, c.kin, c.sora, c.fuji, c.mizu, c.shiro }
+local term = { "{{ term-black }}", c.beni, c.take, c.kin, c.kori, c.fuji, c.mizu, "{{ term-white }}",
+  c.suna, c.beni, c.take, c.kin, c.sora, c.fuji, c.mizu, "{{ term-bright-white }}" }
 for i, col in ipairs(term) do
   vim.g["terminal_color_" .. (i - 1)] = col
 end

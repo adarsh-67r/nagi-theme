@@ -1,0 +1,37 @@
+(
+    name: "Nagi Asa",
+    foreground: "#141c26",
+    cursor: "#205397",
+    bright_foreground: "#070e16",
+    dim_foreground: "#51545b",
+    normal: (
+        black: "#28313d",
+        red: "#982d20",
+        green: "#2b5d3b",
+        yellow: "#6b4e15",
+        blue: "#205397",
+        magenta: "#713c90",
+        cyan: "#2a5a57",
+        white: "#d4dbe5"
+    ),
+    bright: (
+        black: "#5b5f67",
+        red: "#5e211c",
+        green: "#1d3d2c",
+        yellow: "#433415",
+        blue: "#295da3",
+        magenta: "#472a5f",
+        cyan: "#1c3c3d",
+        white: "#e1e6ee"
+    ),
+    dim: (
+        black: "#e1e6ee",
+        red: "#af5f56",
+        green: "#5d836b",
+        yellow: "#8d784e",
+        blue: "#557cb0",
+        magenta: "#926aaa",
+        cyan: "#5c8180",
+        white: "#51545b"
+    ),
+)

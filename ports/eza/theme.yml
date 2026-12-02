@@ -16,12 +16,12 @@ perms:
   user_write: {foreground: "#ffb4ab"}
   user_execute_file: {foreground: "#9fd3b0", is_bold: true}
   user_execute_other: {foreground: "#9fd3b0"}
-  group_read: {foreground: "#a59269"}
-  group_write: {foreground: "#b68480"}
-  group_execute: {foreground: "#729984"}
-  other_read: {foreground: "#796e54"}
-  other_write: {foreground: "#846464"}
-  other_execute: {foreground: "#547366"}
+  group_read: {foreground: "#bca574"}
+  group_write: {foreground: "#ce948f"}
+  group_execute: {foreground: "#81ad93"}
+  other_read: {foreground: "#9a8964"}
+  other_write: {foreground: "#a97c79"}
+  other_execute: {foreground: "#6b907d"}
   special_user_file: {foreground: "#d6bee4"}
   special_other: {foreground: "#d6bee4"}
   attribute: {foreground: "#8d9199"}

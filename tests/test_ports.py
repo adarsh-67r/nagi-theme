@@ -200,6 +200,23 @@ class Apps(unittest.TestCase):
         self.assertIn('Comment = { fg = c.hai, italic = true }', t)
 
 
+class Asa(unittest.TestCase):
+    def test_vscode_light(self):
+        t = json.loads((ROOT / "ports/vscode/themes/nagi-asa-color-theme.json").read_text())
+        self.assertEqual((t["name"], t["type"]), ("Nagi Asa", "light"))
+        self.assertEqual(t["colors"]["editor.background"], "#f4f6fa")
+        self.assertTrue(t["colors"]["widget.shadow"].startswith("#070e16"))
+
+    def test_names_inside_files(self):
+        self.assertIn('vim.g.colors_name = "nagi-asa"', (ROOT / "ports/nvim/colors/nagi-asa.lua").read_text())
+        self.assertIn('vim.o.background = "light"', (ROOT / "ports/nvim/colors/nagi-asa.lua").read_text())
+        self.assertIn("[palettes.nagi-asa]", (ROOT / "ports/starship/palette-asa.toml").read_text())
+        g = (ROOT / "ports/delta/nagi-asa.gitconfig").read_text()
+        self.assertIn("syntax-theme = Nagi-Asa", g)
+        self.assertIn("dark = false", g)
+        self.assertIn('name: "Nagi Asa"', (ROOT / "ports/cosmic/Nagi-Asa.ron").read_text())
+
+
 class Meaning(unittest.TestCase):
     def test_beni_is_only_for_errors_in_syntax(self):
         t = json.loads((ROOT / "ports/vscode/themes/nagi-color-theme.json").read_text())
