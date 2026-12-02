@@ -7,7 +7,7 @@ vim.g.colors_name = "nagi"
 
 local c = {
   yoru = "#070e16", umi = "#0a131d", kumo = "#0f1a26", kage = "#141c26", iwa = "#1c2633",
-  kiri = "#3a4656", suna = "#5c6470", hai = "#8d9199", shimo = "#c3cad6", yuki = "#e1e2e8",
+  kiri = "#3a4656", suna = "#5f6773", hai = "#8d9199", shimo = "#c3cad6", yuki = "#e1e2e8",
   shiro = "#f4f6fa", kori = "#a2c9fd", sora = "#c2dcff", kasumi = "#bbc7db", mizu = "#7fc4c0",
   take = "#9fd3b0", kin = "#e8c98a", sabi = "#f0b08a", beni = "#ffb4ab", fuji = "#d6bee4",
   add = "#253637", del = "#363037", chg = "#2b2e2d",
@@ -25,15 +25,15 @@ local hl = {
   CursorLine = { bg = c.kage },
   CursorColumn = { link = "CursorLine" },
   ColorColumn = { bg = c.kumo },
-  LineNr = { fg = c.kiri },
+  LineNr = { fg = c.suna },
   CursorLineNr = { fg = c.kori, bold = true },
   SignColumn = { bg = c.umi },
-  FoldColumn = { fg = c.kiri },
+  FoldColumn = { fg = c.suna },
   Folded = { fg = c.hai, bg = c.kumo },
   VertSplit = { fg = c.iwa },
   WinSeparator = { fg = c.iwa },
   StatusLine = { fg = c.shimo, bg = c.yoru },
-  StatusLineNC = { fg = c.kiri, bg = c.yoru },
+  StatusLineNC = { fg = c.suna, bg = c.yoru },
   TabLine = { fg = c.hai, bg = c.kumo },
   TabLineFill = { bg = c.yoru },
   TabLineSel = { fg = c.umi, bg = c.kori, bold = true },
@@ -117,7 +117,7 @@ local hl = {
   LspReferenceText = { bg = c.iwa },
   LspReferenceRead = { bg = c.iwa },
   LspReferenceWrite = { bg = c.iwa },
-  LspInlayHint = { fg = c.kiri, italic = true },
+  LspInlayHint = { fg = c.suna, italic = true },
   -- git
   Added = { fg = c.take },
   Changed = { fg = c.kin },
@@ -132,7 +132,7 @@ for group, spec in pairs(hl) do
 end
 
 local term = { c.iwa, c.beni, c.take, c.kin, c.kori, c.fuji, c.mizu, c.shimo,
-  c.kiri, c.beni, c.take, c.kin, c.sora, c.fuji, c.mizu, c.shiro }
+  c.suna, c.beni, c.take, c.kin, c.sora, c.fuji, c.mizu, c.shiro }
 for i, col in ipairs(term) do
   vim.g["terminal_color_" .. (i - 1)] = col
 end

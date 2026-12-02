@@ -14,7 +14,7 @@ class Build(unittest.TestCase):
         self.assertEqual(C["kori"], C["blue"])
         self.assertEqual(C["kori"], "#a2c9fd")
         self.assertEqual(C["umi"], "#0a131d")
-        self.assertEqual(C["suna"], "#5c6470")
+        self.assertEqual(C["suna"], "#5f6773")
 
     def test_filters(self):
         r = lambda t: render(t, C)

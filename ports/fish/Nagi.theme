@@ -11,7 +11,7 @@ fish_color_operator 7fc4c0
 fish_color_escape 7fc4c0
 fish_color_error ffb4ab
 fish_color_comment 8d9199
-fish_color_autosuggestion 5c6470
+fish_color_autosuggestion 5f6773
 fish_color_valid_path --underline
 fish_color_selection --background=1c2633
 fish_color_search_match --background=1c2633

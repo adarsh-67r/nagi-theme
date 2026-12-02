@@ -65,7 +65,7 @@ Every color has a Japanese name and a plain English role. Use whichever you like
 | | kage · 影 shadow | surface0 | `#141c26` |
 | | iwa · 岩 rock | surface1 | `#1c2633` |
 | | kiri · 霧 fog | overlay0 | `#3a4656` |
-| | suna · 砂 sand | overlay1 | `#5c6470` |
+| | suna · 砂 sand | overlay1 | `#5f6773` |
 | Text | hai · 灰 ash | subtext0 | `#8d9199` |
 | | shimo · 霜 frost | subtext1 | `#c3cad6` |
 | | yuki · 雪 snow | text | `#e1e2e8` |
@@ -88,9 +88,10 @@ Every color has a Japanese name and a plain English role. Use whichever you like
 - **Background** is `umi`. Chrome around it (sidebars, title and status bars) goes darker: `yoru`, `kumo`. Raised surfaces and selections go lighter: `kage`, `iwa`.
 - **`kori` is the one accent**: focus, selection, cursor, links, active items. It is not a syntax color.
 - **Meaning is fixed**: `beni` is only for errors and deletions, `take` for success and additions, `kin` for warnings.
+- **Readability**: `hai` and everything brighter is text (WCAG AA, 4.5:1 on every background). `suna` is the quiet-but-readable tier: line numbers, hints, placeholders, terminal bright black. `kiri` is for borders and rules only, never text. `tests/test_contrast.py` enforces this.
 - **Haori colors** are for bold highlights, badges and diff backgrounds, never body text.
 - **Syntax**: keywords `fuji`, strings `take`, numbers and constants `kin`, functions `mizu`, types `kasumi`, parameters `sabi`, comments `hai` in italic, plain text `yuki`.
-- **Terminal**: black `iwa`, red `beni`, green `take`, yellow `kin`, blue `kori`, magenta `fuji`, cyan `mizu`, white `shimo`. Brights lean toward `shiro`, dims toward `umi`.
+- **Terminal**: black `iwa` (bright black `suna`), red `beni`, green `take`, yellow `kin`, blue `kori`, magenta `fuji`, cyan `mizu`, white `shimo`. Brights lean toward `shiro`, dims toward `umi`.
 
 ## Making a port
 

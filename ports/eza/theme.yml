@@ -43,7 +43,7 @@ users:
   user_root: {foreground: "#ffb4ab", is_bold: true}
   user_other: {foreground: "#8d9199"}
   group_yours: {foreground: "#8691a2"}
-  group_other: {foreground: "#5c6470"}
+  group_other: {foreground: "#5f6773"}
   group_root: {foreground: "#ffb4ab"}
 links:
   normal: {foreground: "#7fc4c0"}
@@ -54,7 +54,7 @@ git:
   deleted: {foreground: "#ffb4ab"}
   renamed: {foreground: "#7fc4c0"}
   typechange: {foreground: "#d6bee4"}
-  ignored: {foreground: "#3a4656"}
+  ignored: {foreground: "#5f6773"}
   conflicted: {foreground: "#ffb4ab", is_bold: true}
 git_repo:
   branch_main: {foreground: "#a2c9fd"}
@@ -69,8 +69,8 @@ file_type:
   crypto: {foreground: "#f0b08a"}
   document: {foreground: "#c3cad6"}
   compressed: {foreground: "#f0b08a"}
-  temp: {foreground: "#3a4656"}
-  compiled: {foreground: "#5c6470"}
+  temp: {foreground: "#5f6773"}
+  compiled: {foreground: "#5f6773"}
   build: {foreground: "#e8c98a", is_underline: true}
   source: {foreground: "#c2dcff"}
 punctuation: {foreground: "#3a4656"}

@@ -26,10 +26,10 @@
 <text x="740" y="170" fill="#e1e2e8" font-size="15" font-weight="700">kiri</text>
 <text x="740" y="188" fill="#8d9199" font-size="13">overlay0</text>
 <text x="740" y="205" fill="#c3cad6" font-size="13">#3a4656</text>
-<rect x="880" y="86" width="126" height="64" rx="10" fill="#5c6470" stroke="#1c2633"/>
+<rect x="880" y="86" width="126" height="64" rx="10" fill="#5f6773" stroke="#1c2633"/>
 <text x="880" y="170" fill="#e1e2e8" font-size="15" font-weight="700">suna</text>
 <text x="880" y="188" fill="#8d9199" font-size="13">overlay1</text>
-<text x="880" y="205" fill="#c3cad6" font-size="13">#5c6470</text>
+<text x="880" y="205" fill="#c3cad6" font-size="13">#5f6773</text>
 <text x="40" y="251" fill="#8d9199" font-size="15" letter-spacing="3">TEXT</text>
 <rect x="40" y="267" width="126" height="64" rx="10" fill="#8d9199" stroke="#1c2633"/>
 <text x="40" y="351" fill="#e1e2e8" font-size="15" font-weight="700">hai</text>

@@ -13,7 +13,7 @@
     map-styles = bold purple => syntax "#3d3e4f", bold cyan => syntax "#273f46"
     line-numbers-minus-style = "#ffb4ab"
     line-numbers-plus-style = "#9fd3b0"
-    line-numbers-zero-style = "#3a4656"
+    line-numbers-zero-style = "#5f6773"
     line-numbers-left-style = "#141c26"
     line-numbers-right-style = "#141c26"
     file-style = "#a2c9fd" bold

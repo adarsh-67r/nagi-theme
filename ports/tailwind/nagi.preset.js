@@ -9,7 +9,7 @@ module.exports = {
         "kage": "#141c26",
         "iwa": "#1c2633",
         "kiri": "#3a4656",
-        "suna": "#5c6470",
+        "suna": "#5f6773",
         "hai": "#8d9199",
         "shimo": "#c3cad6",
         "yuki": "#e1e2e8",
