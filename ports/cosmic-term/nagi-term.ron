@@ -1,0 +1,37 @@
+(
+    name: "Nagi",
+    foreground: "#e1e2e8",
+    cursor: "#a2c9fd",
+    bright_foreground: "#f4f6fa",
+    dim_foreground: "#8d9199",
+    normal: (
+        black: "#1c2633",
+        red: "#ffb4ab",
+        green: "#9fd3b0",
+        yellow: "#e8c98a",
+        blue: "#a2c9fd",
+        magenta: "#d6bee4",
+        cyan: "#7fc4c0",
+        white: "#c3cad6"
+    ),
+    bright: (
+        black: "#3a4656",
+        red: "#fbcecb",
+        green: "#c1e1ce",
+        yellow: "#eddbb7",
+        blue: "#c2dcff",
+        magenta: "#e2d4ed",
+        cyan: "#aed8d7",
+        white: "#f4f6fa"
+    ),
+    dim: (
+        black: "#141c26",
+        red: "#c28c88",
+        green: "#7aa38b",
+        yellow: "#b09c6f",
+        blue: "#7c9cc5",
+        magenta: "#a393b2",
+        cyan: "#629897",
+        white: "#8d9199"
+    ),
+)

@@ -1,0 +1,26 @@
+/* 凪 Nagi: CSS custom properties */
+:root {
+  --nagi-yoru: #070e16;
+  --nagi-umi: #0a131d;
+  --nagi-kumo: #0f1a26;
+  --nagi-kage: #141c26;
+  --nagi-iwa: #1c2633;
+  --nagi-kiri: #3a4656;
+  --nagi-suna: #5c6470;
+  --nagi-hai: #8d9199;
+  --nagi-shimo: #c3cad6;
+  --nagi-yuki: #e1e2e8;
+  --nagi-shiro: #f4f6fa;
+  --nagi-kori: #a2c9fd;
+  --nagi-sora: #c2dcff;
+  --nagi-kasumi: #bbc7db;
+  --nagi-mizu: #7fc4c0;
+  --nagi-take: #9fd3b0;
+  --nagi-kin: #e8c98a;
+  --nagi-sabi: #f0b08a;
+  --nagi-beni: #ffb4ab;
+  --nagi-fuji: #d6bee4;
+  --nagi-haori-kin: #c99a3b;
+  --nagi-haori-midori: #4f8a62;
+  --nagi-haori-sabi: #b0603a;
+}

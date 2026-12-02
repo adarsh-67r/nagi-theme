@@ -1,0 +1,26 @@
+# 凪 Nagi for delta: needs the Nagi bat theme (ports/bat). Include from ~/.gitconfig:
+#   [include]
+#       path = /path/to/nagi.gitconfig
+#   [delta]
+#       features = nagi
+[delta "nagi"]
+    syntax-theme = Nagi
+    dark = true
+    minus-style = syntax "#363037"
+    minus-emph-style = syntax "#6c5356"
+    plus-style = syntax "#253637"
+    plus-emph-style = syntax "#466058"
+    map-styles = bold purple => syntax "#3d3e4f", bold cyan => syntax "#273f46"
+    line-numbers-minus-style = "#ffb4ab"
+    line-numbers-plus-style = "#9fd3b0"
+    line-numbers-zero-style = "#3a4656"
+    line-numbers-left-style = "#141c26"
+    line-numbers-right-style = "#141c26"
+    file-style = "#a2c9fd" bold
+    file-decoration-style = "#3a4656" ul
+    hunk-header-style = file line-number syntax
+    hunk-header-decoration-style = "#3a4656" box
+    hunk-header-file-style = "#a2c9fd"
+    hunk-header-line-number-style = "#e8c98a"
+    commit-decoration-style = "#e8c98a" box
+    blame-palette = "#0a131d #0f1a26 #141c26"

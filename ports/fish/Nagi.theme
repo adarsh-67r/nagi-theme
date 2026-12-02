@@ -1,0 +1,27 @@
+# 凪 Nagi for fish 4: copy to ~/.config/fish/themes/, then: fish_config theme choose Nagi
+fish_color_normal e1e2e8
+fish_color_command a2c9fd
+fish_color_keyword d6bee4
+fish_color_param e1e2e8
+fish_color_option bbc7db
+fish_color_quote 9fd3b0
+fish_color_redirection 7fc4c0
+fish_color_end d6bee4
+fish_color_operator 7fc4c0
+fish_color_escape 7fc4c0
+fish_color_error ffb4ab
+fish_color_comment 8d9199
+fish_color_autosuggestion 5c6470
+fish_color_valid_path --underline
+fish_color_selection --background=1c2633
+fish_color_search_match --background=1c2633
+fish_color_cancel ffb4ab
+fish_color_cwd a2c9fd
+fish_color_user 7fc4c0
+fish_color_host a2c9fd
+fish_color_history_current a2c9fd
+fish_pager_color_prefix a2c9fd
+fish_pager_color_completion e1e2e8
+fish_pager_color_description 8d9199
+fish_pager_color_progress 8d9199
+fish_pager_color_selected_background --background=1c2633

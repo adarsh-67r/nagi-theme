@@ -1,0 +1,102 @@
+<h3 align="center">
+  <img src="assets/logo.png" width="120" alt="Nagi logo"/><br/>
+  凪 Nagi
+</h3>
+
+<p align="center"><i>Dead calm.</i> A quiet dark color scheme.</p>
+
+<p align="center">
+  <a href="https://github.com/adarsh-67r/nagi-theme/stargazers"><img src="https://img.shields.io/github/stars/adarsh-67r/nagi-theme?colorA=0a131d&colorB=a2c9fd&style=for-the-badge"></a>
+  <a href="https://github.com/adarsh-67r/nagi-theme/issues"><img src="https://img.shields.io/github/issues/adarsh-67r/nagi-theme?colorA=0a131d&colorB=f0b08a&style=for-the-badge"></a>
+  <a href="https://github.com/adarsh-67r/nagi-theme/commits/main"><img src="https://img.shields.io/github/last-commit/adarsh-67r/nagi-theme?colorA=0a131d&colorB=9fd3b0&style=for-the-badge"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/adarsh-67r/nagi-theme?colorA=0a131d&colorB=d6bee4&style=for-the-badge"></a>
+</p>
+
+<p align="center">
+  <a href="#ports">Ports</a> · <a href="#palette">Palette</a> · <a href="#rules-for-ports">Rules</a> · <a href="#making-a-port">Make a port</a>
+</p>
+
+<p align="center"><img src="assets/palette.svg" alt="The 23 Nagi colors" width="100%"></p>
+
+&nbsp;
+
+## Ports
+
+| App | Folder |
+|---|---|
+| VS Code, Antigravity and other VS Code forks | [ports/vscode](ports/vscode/README.md) |
+| COSMIC desktop | [ports/cosmic](ports/cosmic/README.md) |
+| COSMIC Terminal | [ports/cosmic-term](ports/cosmic-term/README.md) |
+| fish | [ports/fish](ports/fish/README.md) |
+| starship | [ports/starship](ports/starship/README.md) |
+| btop | [ports/btop](ports/btop/README.md) |
+| bat | [ports/bat](ports/bat/README.md) |
+| delta | [ports/delta](ports/delta/README.md) |
+| fzf | [ports/fzf](ports/fzf/README.md) |
+| eza | [ports/eza](ports/eza/README.md) |
+| Neovim | [ports/nvim](ports/nvim/README.md) |
+| kitty | [ports/kitty](ports/kitty/README.md) |
+| Alacritty | [ports/alacritty](ports/alacritty/README.md) |
+| Ghostty | [ports/ghostty](ports/ghostty/README.md) |
+| foot | [ports/foot](ports/foot/README.md) |
+| WezTerm | [ports/wezterm](ports/wezterm/README.md) |
+| fastfetch | [ports/fastfetch](ports/fastfetch/README.md) |
+| CSS variables | [ports/css](ports/css/README.md) |
+| Tailwind CSS | [ports/tailwind](ports/tailwind/README.md) |
+
+Nagi started as the theme of the [nagi](https://github.com/adarsh-67r/nagi) Arch + COSMIC setup.
+
+## Palette
+
+Every color has a Japanese name and a plain English role. Use whichever you like; [`palette.json`](palette.json) has both.
+
+| Group | Name | Role | Hex |
+|---|---|---|---|
+| Base | yoru · 夜 night | crust | `#070e16` |
+| | umi · 海 sea | base | `#0a131d` |
+| | kumo · 雲 cloud | mantle | `#0f1a26` |
+| | kage · 影 shadow | surface0 | `#141c26` |
+| | iwa · 岩 rock | surface1 | `#1c2633` |
+| | kiri · 霧 fog | overlay0 | `#3a4656` |
+| | suna · 砂 sand | overlay1 | `#5c6470` |
+| Text | hai · 灰 ash | subtext0 | `#8d9199` |
+| | shimo · 霜 frost | subtext1 | `#c3cad6` |
+| | yuki · 雪 snow | text | `#e1e2e8` |
+| | shiro · 白 white | bright | `#f4f6fa` |
+| Accent | kori · 氷 ice | blue | `#a2c9fd` |
+| | sora · 空 sky | sky | `#c2dcff` |
+| | kasumi · 霞 haze | lavender | `#bbc7db` |
+| | mizu · 水 water | teal | `#7fc4c0` |
+| | take · 竹 bamboo | green | `#9fd3b0` |
+| | kin · 金 gold | yellow | `#e8c98a` |
+| | sabi · 錆 rust | orange | `#f0b08a` |
+| | beni · 紅 crimson | red | `#ffb4ab` |
+| | fuji · 藤 wisteria | mauve | `#d6bee4` |
+| Haori | haori-kin | gold | `#c99a3b` |
+| | haori-midori | forest | `#4f8a62` |
+| | haori-sabi | rust | `#b0603a` |
+
+## Rules for ports
+
+- **Background** is `umi`. Chrome around it (sidebars, title and status bars) goes darker: `yoru`, `kumo`. Raised surfaces and selections go lighter: `kage`, `iwa`.
+- **`kori` is the one accent**: focus, selection, cursor, links, active items. It is not a syntax color.
+- **Meaning is fixed**: `beni` is only for errors and deletions, `take` for success and additions, `kin` for warnings.
+- **Haori colors** are for bold highlights, badges and diff backgrounds, never body text.
+- **Syntax**: keywords `fuji`, strings `take`, numbers and constants `kin`, functions `mizu`, types `kasumi`, parameters `sabi`, comments `hai` in italic, plain text `yuki`.
+- **Terminal**: black `iwa`, red `beni`, green `take`, yellow `kin`, blue `kori`, magenta `fuji`, cyan `mizu`, white `shimo`. Brights lean toward `shiro`, dims toward `umi`.
+
+## Making a port
+
+Ports are generated from `palette.json`, so a color changes everywhere at once.
+
+1. Write `ports/<app>/<file>.tmpl` using `{{ kori }}`. Filters: `bare` (no `#`), `upper`, `alpha 0.5`, `mix umi 0.25`, `ron` (COSMIC floats), `rgb`, `ansi` (`162;201;253`).
+2. Run `python3 build.py`. It writes `<file>` next to the template. Commit both.
+3. Never edit generated files by hand; CI runs `python3 build.py --check`.
+
+Needs only Python 3.11+.
+
+&nbsp;
+
+<p align="center"><img src="assets/footer.svg" alt="" width="100%"></p>
+
+<p align="center">Copyright &copy; 2026 <a href="https://github.com/adarsh-67r">adarsh-67r</a> · <a href="LICENSE">MIT</a></p>

@@ -1,0 +1,26 @@
+/* 凪 Nagi for Tailwind CSS v4: @import "./nagi.css"; after @import "tailwindcss"; */
+@theme {
+  --color-yoru: #070e16;
+  --color-umi: #0a131d;
+  --color-kumo: #0f1a26;
+  --color-kage: #141c26;
+  --color-iwa: #1c2633;
+  --color-kiri: #3a4656;
+  --color-suna: #5c6470;
+  --color-hai: #8d9199;
+  --color-shimo: #c3cad6;
+  --color-yuki: #e1e2e8;
+  --color-shiro: #f4f6fa;
+  --color-kori: #a2c9fd;
+  --color-sora: #c2dcff;
+  --color-kasumi: #bbc7db;
+  --color-mizu: #7fc4c0;
+  --color-take: #9fd3b0;
+  --color-kin: #e8c98a;
+  --color-sabi: #f0b08a;
+  --color-beni: #ffb4ab;
+  --color-fuji: #d6bee4;
+  --color-haori-kin: #c99a3b;
+  --color-haori-midori: #4f8a62;
+  --color-haori-sabi: #b0603a;
+}

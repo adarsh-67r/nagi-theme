@@ -1,0 +1,17 @@
+# 凪 Nagi for WezTerm
+[colors]
+background = "#0a131d"
+foreground = "#e1e2e8"
+cursor_bg = "#a2c9fd"
+cursor_fg = "#0a131d"
+cursor_border = "#a2c9fd"
+selection_bg = "#1c2633"
+selection_fg = "#e1e2e8"
+scrollbar_thumb = "#1c2633"
+split = "#3a4656"
+ansi = ["#1c2633", "#ffb4ab", "#9fd3b0", "#e8c98a", "#a2c9fd", "#d6bee4", "#7fc4c0", "#c3cad6"]
+brights = ["#3a4656", "#fbcecb", "#c1e1ce", "#eddbb7", "#c2dcff", "#e2d4ed", "#aed8d7", "#f4f6fa"]
+
+[metadata]
+name = "Nagi"
+origin_url = "https://github.com/adarsh-67r/nagi-theme"

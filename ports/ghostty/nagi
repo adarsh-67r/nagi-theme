@@ -1,0 +1,23 @@
+# 凪 Nagi for Ghostty
+background = #0a131d
+foreground = #e1e2e8
+cursor-color = #a2c9fd
+cursor-text = #0a131d
+selection-background = #1c2633
+selection-foreground = #e1e2e8
+palette = 0=#1c2633
+palette = 1=#ffb4ab
+palette = 2=#9fd3b0
+palette = 3=#e8c98a
+palette = 4=#a2c9fd
+palette = 5=#d6bee4
+palette = 6=#7fc4c0
+palette = 7=#c3cad6
+palette = 8=#3a4656
+palette = 9=#fbcecb
+palette = 10=#c1e1ce
+palette = 11=#eddbb7
+palette = 12=#c2dcff
+palette = 13=#e2d4ed
+palette = 14=#aed8d7
+palette = 15=#f4f6fa

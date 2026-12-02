@@ -1,0 +1,86 @@
+# 凪 Nagi for eza (0.18+): copy to ~/.config/eza/theme.yml
+colourful: true
+filekinds:
+  normal: {foreground: "{{ yuki }}"}
+  directory: {foreground: "{{ kori }}", is_bold: true}
+  symlink: {foreground: "{{ mizu }}"}
+  pipe: {foreground: "{{ kin }}"}
+  block_device: {foreground: "{{ kin }}", is_bold: true}
+  char_device: {foreground: "{{ kin }}", is_bold: true}
+  socket: {foreground: "{{ fuji }}"}
+  special: {foreground: "{{ fuji }}"}
+  executable: {foreground: "{{ take }}", is_bold: true}
+  mount_point: {foreground: "{{ sora }}", is_underline: true}
+perms:
+  user_read: {foreground: "{{ kin }}"}
+  user_write: {foreground: "{{ beni }}"}
+  user_execute_file: {foreground: "{{ take }}", is_bold: true}
+  user_execute_other: {foreground: "{{ take }}"}
+  group_read: {foreground: "{{ kin | mix umi 0.3 }}"}
+  group_write: {foreground: "{{ beni | mix umi 0.3 }}"}
+  group_execute: {foreground: "{{ take | mix umi 0.3 }}"}
+  other_read: {foreground: "{{ kin | mix umi 0.5 }}"}
+  other_write: {foreground: "{{ beni | mix umi 0.5 }}"}
+  other_execute: {foreground: "{{ take | mix umi 0.5 }}"}
+  special_user_file: {foreground: "{{ fuji }}"}
+  special_other: {foreground: "{{ fuji }}"}
+  attribute: {foreground: "{{ hai }}"}
+size:
+  number_byte: {foreground: "{{ shimo }}"}
+  number_kilo: {foreground: "{{ mizu }}"}
+  number_mega: {foreground: "{{ kori }}"}
+  number_giga: {foreground: "{{ fuji }}"}
+  number_huge: {foreground: "{{ beni }}"}
+  unit_byte: {foreground: "{{ hai }}"}
+  unit_kilo: {foreground: "{{ mizu | mix umi 0.3 }}"}
+  unit_mega: {foreground: "{{ kori | mix umi 0.3 }}"}
+  unit_giga: {foreground: "{{ fuji | mix umi 0.3 }}"}
+  unit_huge: {foreground: "{{ beni | mix umi 0.3 }}"}
+  major: {foreground: "{{ kin }}"}
+  minor: {foreground: "{{ kin }}"}
+users:
+  user_you: {foreground: "{{ kasumi }}"}
+  user_root: {foreground: "{{ beni }}", is_bold: true}
+  user_other: {foreground: "{{ hai }}"}
+  group_yours: {foreground: "{{ kasumi | mix umi 0.3 }}"}
+  group_other: {foreground: "{{ suna }}"}
+  group_root: {foreground: "{{ beni }}"}
+links:
+  normal: {foreground: "{{ mizu }}"}
+  multi_link_file: {foreground: "{{ kin }}"}
+git:
+  new: {foreground: "{{ take }}"}
+  modified: {foreground: "{{ kin }}"}
+  deleted: {foreground: "{{ beni }}"}
+  renamed: {foreground: "{{ mizu }}"}
+  typechange: {foreground: "{{ fuji }}"}
+  ignored: {foreground: "{{ kiri }}"}
+  conflicted: {foreground: "{{ beni }}", is_bold: true}
+git_repo:
+  branch_main: {foreground: "{{ kori }}"}
+  branch_other: {foreground: "{{ fuji }}"}
+  git_clean: {foreground: "{{ take }}"}
+  git_dirty: {foreground: "{{ kin }}"}
+file_type:
+  image: {foreground: "{{ fuji }}"}
+  video: {foreground: "{{ beni }}"}
+  music: {foreground: "{{ mizu }}"}
+  lossless: {foreground: "{{ mizu }}"}
+  crypto: {foreground: "{{ sabi }}"}
+  document: {foreground: "{{ shimo }}"}
+  compressed: {foreground: "{{ sabi }}"}
+  temp: {foreground: "{{ kiri }}"}
+  compiled: {foreground: "{{ suna }}"}
+  build: {foreground: "{{ kin }}", is_underline: true}
+  source: {foreground: "{{ sora }}"}
+punctuation: {foreground: "{{ kiri }}"}
+date: {foreground: "{{ kasumi }}"}
+inode: {foreground: "{{ hai }}"}
+blocks: {foreground: "{{ hai }}"}
+header: {foreground: "{{ shimo }}", is_underline: true}
+octal: {foreground: "{{ mizu }}"}
+flags: {foreground: "{{ fuji }}"}
+symlink_path: {foreground: "{{ mizu }}"}
+control_char: {foreground: "{{ beni }}"}
+broken_symlink: {foreground: "{{ beni }}"}
+broken_path_overlay: {foreground: "{{ beni }}", is_underline: true}

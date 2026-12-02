@@ -1,0 +1,138 @@
+-- 凪 Nagi for Neovim: put in ~/.config/nvim/colors/, then :colorscheme nagi
+vim.cmd("hi clear")
+if vim.fn.exists("syntax_on") == 1 then vim.cmd("syntax reset") end
+vim.o.background = "dark"
+vim.o.termguicolors = true
+vim.g.colors_name = "nagi"
+
+local c = {
+  yoru = "{{ yoru }}", umi = "{{ umi }}", kumo = "{{ kumo }}", kage = "{{ kage }}", iwa = "{{ iwa }}",
+  kiri = "{{ kiri }}", suna = "{{ suna }}", hai = "{{ hai }}", shimo = "{{ shimo }}", yuki = "{{ yuki }}",
+  shiro = "{{ shiro }}", kori = "{{ kori }}", sora = "{{ sora }}", kasumi = "{{ kasumi }}", mizu = "{{ mizu }}",
+  take = "{{ take }}", kin = "{{ kin }}", sabi = "{{ sabi }}", beni = "{{ beni }}", fuji = "{{ fuji }}",
+  add = "{{ take | mix umi 0.82 }}", del = "{{ beni | mix umi 0.82 }}", chg = "{{ kin | mix umi 0.85 }}",
+  text = "{{ kin | mix umi 0.6 }}",
+}
+
+local hl = {
+  -- editor
+  Normal = { fg = c.yuki, bg = c.umi },
+  NormalNC = { link = "Normal" },
+  NormalFloat = { fg = c.yuki, bg = c.kumo },
+  FloatBorder = { fg = c.kiri, bg = c.kumo },
+  FloatTitle = { fg = c.kori, bg = c.kumo, bold = true },
+  Cursor = { fg = c.umi, bg = c.kori },
+  CursorLine = { bg = c.kage },
+  CursorColumn = { link = "CursorLine" },
+  ColorColumn = { bg = c.kumo },
+  LineNr = { fg = c.kiri },
+  CursorLineNr = { fg = c.kori, bold = true },
+  SignColumn = { bg = c.umi },
+  FoldColumn = { fg = c.kiri },
+  Folded = { fg = c.hai, bg = c.kumo },
+  VertSplit = { fg = c.iwa },
+  WinSeparator = { fg = c.iwa },
+  StatusLine = { fg = c.shimo, bg = c.yoru },
+  StatusLineNC = { fg = c.kiri, bg = c.yoru },
+  TabLine = { fg = c.hai, bg = c.kumo },
+  TabLineFill = { bg = c.yoru },
+  TabLineSel = { fg = c.umi, bg = c.kori, bold = true },
+  WinBar = { fg = c.shimo },
+  Visual = { bg = c.iwa },
+  Search = { fg = c.umi, bg = c.kin },
+  IncSearch = { fg = c.umi, bg = c.kori },
+  CurSearch = { link = "IncSearch" },
+  Substitute = { fg = c.umi, bg = c.beni },
+  MatchParen = { fg = c.kori, bg = c.iwa, bold = true },
+  Pmenu = { fg = c.shimo, bg = c.kumo },
+  PmenuSel = { fg = c.yuki, bg = c.iwa, bold = true },
+  PmenuSbar = { bg = c.kage },
+  PmenuThumb = { bg = c.kiri },
+  NonText = { fg = c.kage },
+  Whitespace = { fg = c.kage },
+  EndOfBuffer = { fg = c.umi },
+  Directory = { fg = c.kori },
+  Title = { fg = c.kori, bold = true },
+  ErrorMsg = { fg = c.beni },
+  WarningMsg = { fg = c.kin },
+  MoreMsg = { fg = c.take },
+  Question = { fg = c.kori },
+  ModeMsg = { fg = c.shimo, bold = true },
+  SpellBad = { sp = c.beni, undercurl = true },
+  SpellCap = { sp = c.kin, undercurl = true },
+  DiffAdd = { bg = c.add },
+  DiffDelete = { bg = c.del },
+  DiffChange = { bg = c.chg },
+  DiffText = { bg = c.text },
+  -- syntax
+  Comment = { fg = c.hai, italic = true },
+  Constant = { fg = c.kin },
+  String = { fg = c.take },
+  Character = { fg = c.take },
+  Number = { fg = c.kin },
+  Boolean = { fg = c.kin },
+  Identifier = { fg = c.yuki },
+  Function = { fg = c.mizu },
+  Statement = { fg = c.fuji },
+  Keyword = { fg = c.fuji },
+  Operator = { fg = c.shimo },
+  PreProc = { fg = c.fuji },
+  Type = { fg = c.kasumi },
+  Special = { fg = c.mizu },
+  Delimiter = { fg = c.hai },
+  Underlined = { fg = c.kori, underline = true },
+  Todo = { fg = c.umi, bg = c.kin, bold = true },
+  Error = { fg = c.beni },
+  -- treesitter
+  ["@variable"] = { fg = c.yuki },
+  ["@variable.parameter"] = { fg = c.sabi, italic = true },
+  ["@variable.member"] = { fg = c.shimo },
+  ["@variable.builtin"] = { fg = c.beni },
+  ["@constant.builtin"] = { fg = c.kin },
+  ["@module"] = { fg = c.kasumi },
+  ["@string.escape"] = { fg = c.mizu },
+  ["@string.regexp"] = { fg = c.mizu },
+  ["@function.builtin"] = { fg = c.mizu },
+  ["@constructor"] = { fg = c.kasumi },
+  ["@property"] = { fg = c.shimo },
+  ["@punctuation.bracket"] = { fg = c.hai },
+  ["@tag"] = { fg = c.kori },
+  ["@tag.attribute"] = { fg = c.kin },
+  ["@tag.delimiter"] = { fg = c.hai },
+  ["@markup.heading"] = { fg = c.kori, bold = true },
+  ["@markup.link"] = { fg = c.sora, underline = true },
+  ["@markup.raw"] = { fg = c.take },
+  ["@markup.strong"] = { bold = true },
+  ["@markup.italic"] = { italic = true },
+  -- diagnostics
+  DiagnosticError = { fg = c.beni },
+  DiagnosticWarn = { fg = c.kin },
+  DiagnosticInfo = { fg = c.kori },
+  DiagnosticHint = { fg = c.mizu },
+  DiagnosticOk = { fg = c.take },
+  DiagnosticUnderlineError = { sp = c.beni, undercurl = true },
+  DiagnosticUnderlineWarn = { sp = c.kin, undercurl = true },
+  DiagnosticUnderlineInfo = { sp = c.kori, undercurl = true },
+  DiagnosticUnderlineHint = { sp = c.mizu, undercurl = true },
+  LspReferenceText = { bg = c.iwa },
+  LspReferenceRead = { bg = c.iwa },
+  LspReferenceWrite = { bg = c.iwa },
+  LspInlayHint = { fg = c.kiri, italic = true },
+  -- git
+  Added = { fg = c.take },
+  Changed = { fg = c.kin },
+  Removed = { fg = c.beni },
+  GitSignsAdd = { fg = c.take },
+  GitSignsChange = { fg = c.kin },
+  GitSignsDelete = { fg = c.beni },
+}
+
+for group, spec in pairs(hl) do
+  vim.api.nvim_set_hl(0, group, spec)
+end
+
+local term = { c.iwa, c.beni, c.take, c.kin, c.kori, c.fuji, c.mizu, c.shimo,
+  c.kiri, c.beni, c.take, c.kin, c.sora, c.fuji, c.mizu, c.shiro }
+for i, col in ipairs(term) do
+  vim.g["terminal_color_" .. (i - 1)] = col
+end

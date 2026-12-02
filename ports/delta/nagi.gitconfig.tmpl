@@ -1,0 +1,26 @@
+# 凪 Nagi for delta: needs the Nagi bat theme (ports/bat). Include from ~/.gitconfig:
+#   [include]
+#       path = /path/to/nagi.gitconfig
+#   [delta]
+#       features = nagi
+[delta "nagi"]
+    syntax-theme = Nagi
+    dark = true
+    minus-style = syntax "{{ beni | mix umi 0.82 }}"
+    minus-emph-style = syntax "{{ beni | mix umi 0.6 }}"
+    plus-style = syntax "{{ take | mix umi 0.82 }}"
+    plus-emph-style = syntax "{{ take | mix umi 0.6 }}"
+    map-styles = bold purple => syntax "{{ fuji | mix umi 0.75 }}", bold cyan => syntax "{{ mizu | mix umi 0.75 }}"
+    line-numbers-minus-style = "{{ beni }}"
+    line-numbers-plus-style = "{{ take }}"
+    line-numbers-zero-style = "{{ kiri }}"
+    line-numbers-left-style = "{{ kage }}"
+    line-numbers-right-style = "{{ kage }}"
+    file-style = "{{ kori }}" bold
+    file-decoration-style = "{{ kiri }}" ul
+    hunk-header-style = file line-number syntax
+    hunk-header-decoration-style = "{{ kiri }}" box
+    hunk-header-file-style = "{{ kori }}"
+    hunk-header-line-number-style = "{{ kin }}"
+    commit-decoration-style = "{{ kin }}" box
+    blame-palette = "{{ umi }} {{ kumo }} {{ kage }}"

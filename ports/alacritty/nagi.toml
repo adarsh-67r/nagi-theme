@@ -1,0 +1,42 @@
+# 凪 Nagi for Alacritty
+[colors.primary]
+background = "#0a131d"
+foreground = "#e1e2e8"
+dim_foreground = "#8d9199"
+bright_foreground = "#f4f6fa"
+
+[colors.cursor]
+text = "#0a131d"
+cursor = "#a2c9fd"
+
+[colors.selection]
+text = "CellForeground"
+background = "#1c2633"
+
+[colors.search.matches]
+foreground = "#0a131d"
+background = "#e8c98a"
+
+[colors.search.focused_match]
+foreground = "#0a131d"
+background = "#a2c9fd"
+
+[colors.normal]
+black = "#1c2633"
+red = "#ffb4ab"
+green = "#9fd3b0"
+yellow = "#e8c98a"
+blue = "#a2c9fd"
+magenta = "#d6bee4"
+cyan = "#7fc4c0"
+white = "#c3cad6"
+
+[colors.bright]
+black = "#3a4656"
+red = "#fbcecb"
+green = "#c1e1ce"
+yellow = "#eddbb7"
+blue = "#c2dcff"
+magenta = "#e2d4ed"
+cyan = "#aed8d7"
+white = "#f4f6fa"

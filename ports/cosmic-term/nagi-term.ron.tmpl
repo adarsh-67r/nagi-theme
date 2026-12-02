@@ -1,0 +1,37 @@
+(
+    name: "Nagi",
+    foreground: "{{ yuki }}",
+    cursor: "{{ kori }}",
+    bright_foreground: "{{ shiro }}",
+    dim_foreground: "{{ hai }}",
+    normal: (
+        black: "{{ iwa }}",
+        red: "{{ beni }}",
+        green: "{{ take }}",
+        yellow: "{{ kin }}",
+        blue: "{{ kori }}",
+        magenta: "{{ fuji }}",
+        cyan: "{{ mizu }}",
+        white: "{{ shimo }}"
+    ),
+    bright: (
+        black: "{{ kiri }}",
+        red: "{{ beni | mix shiro 0.4 }}",
+        green: "{{ take | mix shiro 0.4 }}",
+        yellow: "{{ kin | mix shiro 0.4 }}",
+        blue: "{{ sora }}",
+        magenta: "{{ fuji | mix shiro 0.4 }}",
+        cyan: "{{ mizu | mix shiro 0.4 }}",
+        white: "{{ shiro }}"
+    ),
+    dim: (
+        black: "{{ kage }}",
+        red: "{{ beni | mix umi 0.25 }}",
+        green: "{{ take | mix umi 0.25 }}",
+        yellow: "{{ kin | mix umi 0.25 }}",
+        blue: "{{ kori | mix umi 0.25 }}",
+        magenta: "{{ fuji | mix umi 0.25 }}",
+        cyan: "{{ mizu | mix umi 0.25 }}",
+        white: "{{ hai }}"
+    ),
+)

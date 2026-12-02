@@ -1,0 +1,143 @@
+{
+  "name": "Nagi",
+  "colors": [
+    {
+      "jp": "yoru",
+      "en": "crust",
+      "group": "base",
+      "hex": "#070e16"
+    },
+    {
+      "jp": "umi",
+      "en": "base",
+      "group": "base",
+      "hex": "#0a131d"
+    },
+    {
+      "jp": "kumo",
+      "en": "mantle",
+      "group": "base",
+      "hex": "#0f1a26"
+    },
+    {
+      "jp": "kage",
+      "en": "surface0",
+      "group": "base",
+      "hex": "#141c26"
+    },
+    {
+      "jp": "iwa",
+      "en": "surface1",
+      "group": "base",
+      "hex": "#1c2633"
+    },
+    {
+      "jp": "kiri",
+      "en": "overlay0",
+      "group": "base",
+      "hex": "#3a4656"
+    },
+    {
+      "jp": "suna",
+      "en": "overlay1",
+      "group": "base",
+      "hex": "#5c6470"
+    },
+    {
+      "jp": "hai",
+      "en": "subtext0",
+      "group": "text",
+      "hex": "#8d9199"
+    },
+    {
+      "jp": "shimo",
+      "en": "subtext1",
+      "group": "text",
+      "hex": "#c3cad6"
+    },
+    {
+      "jp": "yuki",
+      "en": "text",
+      "group": "text",
+      "hex": "#e1e2e8"
+    },
+    {
+      "jp": "shiro",
+      "en": "bright",
+      "group": "text",
+      "hex": "#f4f6fa"
+    },
+    {
+      "jp": "kori",
+      "en": "blue",
+      "group": "accent",
+      "hex": "#a2c9fd"
+    },
+    {
+      "jp": "sora",
+      "en": "sky",
+      "group": "accent",
+      "hex": "#c2dcff"
+    },
+    {
+      "jp": "kasumi",
+      "en": "lavender",
+      "group": "accent",
+      "hex": "#bbc7db"
+    },
+    {
+      "jp": "mizu",
+      "en": "teal",
+      "group": "accent",
+      "hex": "#7fc4c0"
+    },
+    {
+      "jp": "take",
+      "en": "green",
+      "group": "accent",
+      "hex": "#9fd3b0"
+    },
+    {
+      "jp": "kin",
+      "en": "yellow",
+      "group": "accent",
+      "hex": "#e8c98a"
+    },
+    {
+      "jp": "sabi",
+      "en": "orange",
+      "group": "accent",
+      "hex": "#f0b08a"
+    },
+    {
+      "jp": "beni",
+      "en": "red",
+      "group": "accent",
+      "hex": "#ffb4ab"
+    },
+    {
+      "jp": "fuji",
+      "en": "mauve",
+      "group": "accent",
+      "hex": "#d6bee4"
+    },
+    {
+      "jp": "haori-kin",
+      "en": "gold",
+      "group": "haori",
+      "hex": "#c99a3b"
+    },
+    {
+      "jp": "haori-midori",
+      "en": "forest",
+      "group": "haori",
+      "hex": "#4f8a62"
+    },
+    {
+      "jp": "haori-sabi",
+      "en": "rust",
+      "group": "haori",
+      "hex": "#b0603a"
+    }
+  ]
+}

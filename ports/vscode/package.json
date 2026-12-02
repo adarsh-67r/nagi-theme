@@ -1,0 +1,17 @@
+{
+  "name": "nagi-theme",
+  "displayName": "Nagi",
+  "description": "凪 Nagi: a calm dark color scheme.",
+  "version": "0.1.0",
+  "publisher": "nagi",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/adarsh-67r/nagi-theme" },
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Themes"],
+  "keywords": ["theme", "dark", "nagi", "blue", "navy"],
+  "contributes": {
+    "themes": [
+      { "label": "Nagi", "uiTheme": "vs-dark", "path": "./themes/nagi-color-theme.json" }
+    ]
+  }
+}
