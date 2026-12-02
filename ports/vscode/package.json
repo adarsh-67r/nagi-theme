@@ -1,17 +1,47 @@
 {
   "name": "nagi-theme",
   "displayName": "Nagi",
-  "description": "凪 Nagi: a calm dark color scheme.",
-  "version": "0.1.0",
-  "publisher": "nagi",
+  "description": "凪 Nagi: a quiet dark color scheme. Dead calm.",
+  "version": "1.0.0",
+  "publisher": "adarsh-67r",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0a131d",
+    "theme": "dark"
+  },
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/adarsh-67r/nagi-theme" },
-  "engines": { "vscode": "^1.80.0" },
-  "categories": ["Themes"],
-  "keywords": ["theme", "dark", "nagi", "blue", "navy"],
+  "homepage": "https://github.com/adarsh-67r/nagi-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adarsh-67r/nagi-theme"
+  },
+  "bugs": {
+    "url": "https://github.com/adarsh-67r/nagi-theme/issues"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "dark theme",
+    "color theme",
+    "nagi",
+    "blue",
+    "navy",
+    "minimal",
+    "japanese"
+  ],
   "contributes": {
     "themes": [
-      { "label": "Nagi", "uiTheme": "vs-dark", "path": "./themes/nagi-color-theme.json" }
+      {
+        "label": "Nagi",
+        "uiTheme": "vs-dark",
+        "path": "./themes/nagi-color-theme.json"
+      }
     ]
   }
 }

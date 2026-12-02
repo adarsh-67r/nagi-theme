@@ -13,6 +13,13 @@
 </p>
 
 <p align="center">
+  <a href="https://marketplace.visualstudio.com/items?itemName=adarsh-67r.nagi-theme"><img alt="VS Code Marketplace version" src="https://vsmarketplacebadges.dev/version/adarsh-67r.nagi-theme.svg?label=VS%20Code&style=for-the-badge&labelColor=0a131d&color=a2c9fd"></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=adarsh-67r.nagi-theme"><img alt="VS Code Marketplace installs" src="https://vsmarketplacebadges.dev/installs-short/adarsh-67r.nagi-theme.svg?style=for-the-badge&labelColor=0a131d&color=7fc4c0"></a>
+  <a href="https://open-vsx.org/extension/adarsh-67r/nagi-theme"><img alt="Open VSX version" src="https://img.shields.io/open-vsx/v/adarsh-67r/nagi-theme?label=Open%20VSX&colorA=0a131d&colorB=d6bee4&style=for-the-badge"></a>
+  <a href="https://open-vsx.org/extension/adarsh-67r/nagi-theme"><img alt="Open VSX downloads" src="https://img.shields.io/open-vsx/dt/adarsh-67r/nagi-theme?colorA=0a131d&colorB=9fd3b0&style=for-the-badge"></a>
+</p>
+
+<p align="center">
   <a href="#ports">Ports</a> · <a href="#palette">Palette</a> · <a href="#rules-for-ports">Rules</a> · <a href="#making-a-port">Make a port</a>
 </p>
 

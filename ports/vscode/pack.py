@@ -5,7 +5,7 @@ import json, sys, zipfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-FILES = ["package.json", "README.md", "themes/nagi-color-theme.json"]
+FILES = ["package.json", "README.md", "icon.png", "themes/nagi-color-theme.json"]
 
 pkg = json.loads((HERE / "package.json").read_text())
 ident = f"{pkg['publisher']}.{pkg['name']}"
@@ -24,6 +24,7 @@ manifest = f"""<?xml version="1.0" encoding="utf-8"?>
   <Dependencies/>
   <Assets>
     <Asset Type="Microsoft.VisualStudio.Code.Manifest" Path="extension/package.json" Addressable="true"/>
+    <Asset Type="Microsoft.VisualStudio.Services.Icons.Default" Path="extension/icon.png" Addressable="true"/>
   </Assets>
 </PackageManifest>
 """
