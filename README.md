@@ -3,7 +3,7 @@
   凪 Nagi
 </h3>
 
-<p align="center"><i>Dead calm.</i> A quiet dark color scheme.</p>
+<p align="center"><i>Dead calm.</i> A quiet color scheme, dark and light.</p>
 
 <p align="center">
   <a href="https://github.com/adarsh-67r/nagi-theme/stargazers"><img src="https://img.shields.io/github/stars/adarsh-67r/nagi-theme?colorA=0a131d&colorB=a2c9fd&style=for-the-badge"></a>
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="#ports">Ports</a> · <a href="#palette">Palette</a> · <a href="#rules-for-ports">Rules</a> · <a href="#making-a-port">Make a port</a>
+  <a href="#ports">Ports</a> · <a href="#palette">Palette</a> · <a href="#rules-for-ports">Rules</a> · <a href="#making-a-port">Make a port</a> · <a href="BRAND.md">Brand</a>
 </p>
 
 <p align="center"><img src="assets/palette.svg" alt="The 23 Nagi colors" width="100%"></p>

@@ -1,0 +1,7 @@
+id = "nagi"
+name = "Nagi"
+version = "1.0.0"
+schema_version = 1
+authors = ["adarsh-67r"]
+description = "凪 Nagi — dead calm. A quiet color scheme, dark and light."
+repository = "https://github.com/adarsh-67r/nagi-theme"

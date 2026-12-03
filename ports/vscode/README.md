@@ -4,7 +4,7 @@
 
 <h3 align="center">凪 Nagi</h3>
 
-<p align="center"><i>Dead calm.</i> A quiet dark color scheme for VS Code, Antigravity and other VS Code forks, with <b>Nagi Asa</b> (朝, morning), its light twin.</p>
+<p align="center"><i>Dead calm.</i> A quiet color scheme, dark and light, for VS Code, Antigravity and other VS Code forks: <b>Nagi</b> and <b>Nagi Asa</b> (朝, morning).</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/adarsh-67r/nagi-theme/main/assets/palette.png" alt="The 23 Nagi colors" width="100%"/>
