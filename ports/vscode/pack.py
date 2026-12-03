@@ -16,6 +16,7 @@ manifest = f"""<?xml version="1.0" encoding="utf-8"?>
     <DisplayName>{pkg['displayName']}</DisplayName>
     <Description xml:space="preserve">{pkg['description']}</Description>
     <Categories>Themes</Categories>
+    <GalleryFlags>Public</GalleryFlags>
     <Properties>
       <Property Id="Microsoft.VisualStudio.Code.Engine" Value="{pkg['engines']['vscode']}"/>
     </Properties>
@@ -32,6 +33,7 @@ types = """<?xml version="1.0" encoding="utf-8"?>
 <Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">
   <Default Extension=".json" ContentType="application/json"/>
   <Default Extension=".md" ContentType="text/markdown"/>
+  <Default Extension=".png" ContentType="image/png"/>
   <Default Extension=".vsixmanifest" ContentType="text/xml"/>
 </Types>
 """
