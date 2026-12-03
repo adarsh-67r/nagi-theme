@@ -316,7 +316,7 @@
   "tokenColors": [
     { "scope": ["comment", "punctuation.definition.comment", "string.comment"], "settings": { "foreground": "#8d9199", "fontStyle": "italic" } },
     { "scope": ["keyword", "storage", "storage.type", "storage.modifier", "keyword.control"], "settings": { "foreground": "#d6bee4" } },
-    { "scope": ["keyword.operator", "punctuation.accessor", "keyword.operator.new"], "settings": { "foreground": "#7fc4c0" } },
+    { "scope": ["keyword.operator", "punctuation.accessor", "storage.type.function.arrow"], "settings": { "foreground": "#c3cad6" } },
     { "scope": ["string", "string.quoted", "string.template", "markup.inline.raw"], "settings": { "foreground": "#9fd3b0" } },
     { "scope": ["constant.character.escape", "string.regexp"], "settings": { "foreground": "#7fc4c0" } },
     { "scope": ["constant.numeric", "constant.language", "constant.other", "variable.other.constant", "support.constant"], "settings": { "foreground": "#e8c98a" } },
